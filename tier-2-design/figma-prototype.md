@@ -1,17 +1,45 @@
-# Figma Prototype
+# Interactive Figma Prototype
 
-**Project:** AI Timeline Pyramid
-**Squad:** Team 58
-**Design:** Abdulqudus Muhammed
+## 1. Project Information
 
-[View the Figma prototype](https://www.figma.com/proto/J4DcirUg6HXGyHNjlweilP/AI-Timeline-Pyramid?page-id=0%3A1&node-id=6-2&scaling=min-zoom&content-scaling=fixed)
+**Project Title:** The AI Timeline Pyramid
 
-The prototype presents the five coloured layers, milestone cards, AI-winter marker, and Journey Guide. Its layout connects an overview of the field with a detail panel for individual events.
+**Design Tool:** Figma
 
-The [wireframe](wireframe.svg) records the layout and event placement. The [interactive presentation](../tier-4-presentation/index.html) brings the design together with the full milestone explanations, impact notes, and sources.
+**Prototype Type:** Interactive Pyramid Timeline
 
-## Prototype screenshots
+## 2. Prototype Link
 
+[Open The AI Timeline Pyramid — Interactive Figma Prototype](https://www.figma.com/proto/J4DcirUg6HXGyHNjlweilP/AI-Timeline-Pyramid?page-id=0%3A1&node-id=6-2&viewport=-808%2C936%2C0.2&t=Ga5KaXahtokqUlwJ-1&scaling=min-zoom&content-scaling=fixed)
+
+## 3. Prototype Description
+
+The prototype presents the history and evolution of Artificial Intelligence through five interactive pyramid layers.
+
+Each layer represents a major theme in AI development, from its theoretical foundations to modern generative AI and future research possibilities.
+
+Users can interact with individual milestones to explore their historical information through a persistent detail panel.
+
+## 4. Main Interactive Features
+
+- Clickable milestones.
+- Selected milestone highlighting.
+- Persistent milestone detail panel.
+- Display of milestone year, title, subfield and significance.
+- Previous and Next navigation.
+- Reset interaction.
+- Initial empty state.
+- Responsive layout.
+
+## 5. User Interaction Flow
+
+1. The user opens the prototype and sees the complete pyramid.
+2. The user selects a milestone from one of the five layers.
+3. The selected milestone is visually highlighted.
+4. Its corresponding information appears in the detail panel.
+5. The user can navigate to other milestones or reset the interaction.
+
+## 6. Visual Evidence and Prototype Screenshots
 
 The `assets` directory contains screenshots documenting the overall pyramid design and its interactive milestone-detail states.
 
@@ -63,4 +91,10 @@ The overview screenshots communicate the overall visual organisation of the time
 
 Together, they document the visual design, milestone selection experience and information presentation of the interactive AI Timeline Pyramid.
 
-The screenshots accompany the Figma design. The complete milestone notes are also available in the HTML presentation.
+The screenshots complement the live Figma prototype, which remains the primary interactive demonstration of the project.
+
+## 7. Purpose of the Prototype
+
+The prototype demonstrates how historical AI research can be transformed into an interactive learning experience.
+
+It allows users to explore the development of Artificial Intelligence through a structured visual timeline.

@@ -1,68 +1,169 @@
-# Tier 2 — Pyramid Design
+# Tier 2 — Design Documentation
 
-## Design concept
+## 1. Project Overview
 
-We chose a pyramid to connect AI’s long history with its more recent capabilities. The wide base holds the ideas and discoveries that made the field possible. The layers above bring together early AI systems, learning methods, generative models, and open questions about the future.
+**Project Title:** The AI Timeline Pyramid
 
-This is a thematic structure rather than a strict division into time periods. Different approaches developed alongside one another, and earlier methods remain useful.
+**Design Objective:**
 
-## Layers and event placement
+To transform the historical research on Artificial Intelligence into an interactive visual timeline that communicates the evolution of AI through five thematic layers.
 
-| Layer | Theme | Events | Colour |
-| --- | --- | --- | --- |
-| 1 — Base | Foundations of AI | Early artificial beings and automata; mathematical neurons; Turing’s imitation game; Dartmouth | Rose |
-| 2 | Symbolic AI and early systems | Logic Theorist; ELIZA; R1/XCON | Amber |
-| Context marker | AI’s first winter | Approximate 1974–1980 downturn | Grey |
-| 3 | Learning, search, and applied AI | Perceptron; backpropagation; Deep Blue; DARPA vehicle challenges; Netflix Prize; ImageNet; AlexNet; AlphaGo | Green |
-| 4 | Generative AI and LLMs | GANs; Transformers; GPT-3; ChatGPT | Blue |
-| 5 — Apex | Future questions | AGI outlook | Violet |
+The pyramid structure represents the progression from foundational ideas and early AI systems to more specialised developments, modern generative AI and future research possibilities.
 
-The AI winter appears as a separate context marker because it describes a period in the field’s history rather than a technical approach. The third layer explicitly includes search, allowing Deep Blue to sit alongside other applied systems without suggesting that it used deep learning. AlphaGo belongs in this layer because it combines learning and search.
+## 2. Design Direction
 
-## Visual narrative
+**Visual Direction:** Light, Modern Technology
 
-Visitors can read upward from the foundation or select any event that interests them. The shape communicates accumulated groundwork and growing capabilities. The apex opens a question about general intelligence rather than presenting a guaranteed destination.
+The design uses a clean and contemporary visual language to communicate the development of Artificial Intelligence. It combines a light background, dark typography, colourful pyramid layers and contrasting milestone cards.
 
-Colour separates the themes, while written layer names and subfield labels make their meaning clear. Colour is therefore a guide rather than the only way to understand the structure.
+The overall interface is designed to make the historical timeline visually accessible while maintaining a clear information hierarchy.
 
-## Layout grid
+### Background and Typography
 
-The [wireframe](wireframe.svg) shows the main arrangement:
+- **Background:** White / light neutral.
+- **Primary text:** Dark navy.
+- **Secondary text:** Muted blue-grey.
+- **Accent:** Teal / cyan.
+- **Panel surfaces:** White or very light neutral with soft shadows.
 
-- A title and short introduction across the top.
-- The pyramid in the larger left column.
-- A milestone detail panel in the right column.
-- Previous, Reset, and Next controls beneath the details.
-- A chronological event selector below the pyramid.
-- A legend and project credits at the bottom.
+The project title uses dark navy typography, with the word "Pyramid" highlighted in teal to create visual emphasis.
 
-On a narrow screen, the detail panel moves below the pyramid. Selecting an event brings its explanation into view. The layers become less sharply tapered so that the event labels remain readable.
+### Pyramid Colour System
 
-## Typography and colour
+Each of the five layers has a distinct colour to support visual identification and navigation.
 
-The presentation uses a light background, dark navy text, and teal accents. Soft layer colours keep the pyramid readable without competing with the content. Event cards use light surfaces; the selected card changes to a darker theme colour with white text.
+| Layer | Theme | Colour |
+|---|---|---|
+| Layer 1 | Foundations of Artificial Intelligence | Coral / Rose |
+| Layer 2 | Symbolic AI and Early AI Systems | Orange / Amber |
+| Layer 3 | Machine Learning, Deep Learning and Applied AI | Green |
+| Layer 4 | Generative AI and Large Language Models | Blue |
+| Layer 5 | Future of Artificial Intelligence | Purple / Violet |
 
-Body text is 16px and event labels are 14px. Short dates and secondary labels are smaller. System fonts keep the presentation consistent without requiring external font downloads.
+### Milestone Card Styling
 
-## Interaction
+Milestones are presented in dark, translucent rectangular cards positioned within their corresponding pyramid layers.
 
-Each event opens a detail panel containing:
+The contrasting card treatment helps individual events stand out against the coloured backgrounds.
 
-1. Year and milestone title.
-2. AI subfield.
-3. What happened.
-4. Why it matters.
-5. Industry and everyday-life impacts.
-6. Supporting sources.
+### Interface Components
 
-Previous and Next follow the research sequence, ending with the future outlook. Reset returns to the introduction. The event selector offers another route to each milestone.
+The interface uses:
 
-Native buttons support keyboard use, selected events have a visible state, and the page announces changes to the detail panel. The same content is available in the written explanatory notes.
+- Rounded information panels.
+- Soft shadows for depth and separation.
+- Dark navy typography for readability.
+- Teal accents for selected visual emphasis.
+- A clean, light background to reduce visual clutter.
 
-## Tools
+## 3. Pyramid Structure
 
-Figma was used for the pyramid prototype and interaction concept. HTML, CSS, and JavaScript provide the final interactive presentation. The research register, notes, and presentation draw from the same milestone dataset, keeping titles, dates, and explanations consistent.
+The timeline is organised into five horizontal, progressively narrower sections that together form a pyramid.
 
-## Design reflection
+The broad foundation represents the early ideas and principles behind Artificial Intelligence, while the narrower upper layers represent later developments and future research possibilities.
 
-The main challenge was balancing the pyramid shape with readable content. A narrow apex works well for the future outlook, but busy layers need more space for event cards. Separating the detailed explanations from the pyramid keeps the overall story visible while allowing each milestone enough room.
+### Layer 1 — Foundations of Artificial Intelligence
+
+Covers early philosophical ideas, mathematical foundations and the formal establishment of AI.
+
+### Layer 2 — Symbolic AI and Early AI Systems
+
+Covers early systems based on symbols, logical reasoning, rules and structured knowledge.
+
+### Layer 3 — Machine Learning, Deep Learning and Applied AI
+
+Covers learning from data, neural networks, computer vision, robotics, recommendation systems and other applied AI developments.
+
+### Layer 4 — Generative AI and Large Language Models
+
+Covers generative models, the Transformer architecture, large language models and conversational AI.
+
+### Layer 5 — The Future of Artificial Intelligence
+
+Represents Artificial General Intelligence (AGI) as a future-facing research goal.
+
+### AI Winter
+
+The First AI Winter appears as a separate horizontal transition marker between Layers 2 and 3. It represents a historical downturn in AI funding and interest rather than a separate technological layer.
+
+## 4. Layout and Interface Decisions
+
+The design uses a two-column composition.
+
+### Left Section — Pyramid Timeline
+
+The pyramid occupies the main visual area on the left.
+
+It contains:
+
+- Five coloured horizontal layers.
+- Layer numbers and descriptions.
+- Individual milestone cards.
+- A separate AI Winter transition marker.
+
+The sections progressively decrease in width towards the top, establishing the pyramid silhouette.
+
+### Right Section — Journey Guide
+
+The right section contains an introductory description and a rounded information panel titled "Journey Guide".
+
+The panel provides the starting point for exploring the timeline and contains:
+
+- An introductory visual symbol.
+- A welcome heading: "Explore the evolution of artificial intelligence."
+- Instructions encouraging users to select milestones.
+- A research-duration indicator.
+- Previous, Reset and Next navigation controls.
+
+When a milestone is selected, the corresponding information is presented through the right-side information area.
+
+## 5. Interaction Design
+
+The prototype is designed as an interactive timeline rather than a static infographic.
+
+Its interaction model includes:
+
+- Selectable milestone cards within the pyramid.
+- Visual distinction for the selected milestone.
+- A right-side information panel for milestone exploration.
+- Previous and Next navigation controls.
+- A Reset control to return to the initial state.
+- An introductory state that guides users before they select a milestone.
+
+The purpose of these interactions is to allow users to explore individual AI developments while maintaining an overview of the entire timeline.
+
+## 6. Design Rationale
+
+### Why a Pyramid?
+
+The pyramid visually communicates the progression of Artificial Intelligence from foundational ideas to increasingly specialised developments and future possibilities.
+
+Its wide base provides a visual foundation, while the narrower upper sections create a clear sense of progression.
+
+### Why Five Distinct Colours?
+
+The colours establish visual separation between the five thematic layers. This makes it easier for users to identify the different stages of AI development.
+
+### Why Dark Milestone Cards?
+
+The dark translucent cards create contrast against the brighter coloured layers. They also give individual milestones a consistent visual treatment.
+
+### Why a Journey Guide?
+
+The Journey Guide introduces users to the experience before they begin exploring. It provides a clear starting point and navigation controls, helping users understand how to interact with the timeline.
+
+### Why a Light Interface?
+
+The light background and dark typography create a clean and readable presentation. The coloured pyramid becomes the main visual focus without requiring an entirely dark interface.
+
+## 7. Tools Used
+
+- Figma Design
+
+## 8. Design Outcome
+
+The outcome of this tier is an interactive pyramid timeline prototype that organises the researched AI milestones into five thematic layers.
+
+Users can select milestones, explore their details and navigate through the historical development of Artificial Intelligence.
+
+The prototype serves as the visual and interaction foundation for the explanatory content developed in Tier 3.
