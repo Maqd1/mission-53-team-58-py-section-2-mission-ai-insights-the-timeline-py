@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore the history and evolution of artificial intelligence through an interactive timeline pyramid."
+    >
+
+    <title>The AI Timeline Pyramid</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="page-layout">
+
+        <!-- LEFT COLUMN: TITLE AND TIMELINE PYRAMID -->
+        <section class="timeline-column">
+
+            <header class="page-title">
+                <h1>
+                    The AI Timeline
+                    <span>Pyramid</span>
+                </h1>
+            </header>
+
+            <section
+                id="pyramid"
+                class="pyramid"
+                aria-label="Interactive AI timeline pyramid"
+            >
+                <!-- JavaScript generates the five layers here. -->
+            </section>
+
+            <!-- Retained for the existing JavaScript.
+                 The layer colours and labels are displayed
+                 directly inside the pyramid. -->
+            <div id="layer-legend" class="visually-hidden"></div>
+
+        </section>
+
+
+        <!-- RIGHT COLUMN: INTRODUCTION AND JOURNEY GUIDE -->
+        <section class="guide-column">
+
+            <p class="guide-introduction">
+                Artificial Intelligence did not appear overnight.
+                From early philosophical ideas and mathematical
+                foundations to systems that learn, reason and
+                generate content, explore the discoveries that
+                shaped the evolution of AI.
+            </p>
+
+
+            <aside class="journey-guide" aria-live="polite">
+
+                <header class="guide-header">
+                    <span>JOURNEY GUIDE</span>
+                    <span>AI · THEN → NEXT</span>
+                </header>
+
+
+                <div id="milestone-details" class="guide-content">
+
+                    <div class="empty-state">
+
+                        <div class="guide-decoration" aria-hidden="true">
+                            <span></span>
+                        </div>
+
+                        <p class="guide-eyebrow">START ANYWHERE</p>
+
+                        <h2>
+                            Explore the evolution of
+                            artificial intelligence.
+                        </h2>
+
+                        <p class="guide-description">
+                            Select any milestone in the pyramid
+                            to discover the breakthrough, the
+                            people behind it and why it matters.
+                        </p>
+
+                        <div class="guide-stat">
+                            <strong>70+</strong>
+                            <span>YEARS OF MODERN AI RESEARCH</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <nav
+                    class="navigation-controls"
+                    aria-label="Milestone navigation"
+                >
+
+                    <button id="previous-btn" type="button" disabled>
+                        ← Previous
+                    </button>
+
+                    <button id="reset-btn" type="button">
+                        Reset
+                    </button>
+
+                    <button id="next-btn" type="button" disabled>
+                        Next →
+                    </button>
+
+                </nav>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
+

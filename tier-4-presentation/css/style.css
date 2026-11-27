@@ -1,0 +1,859 @@
+
+/* =========================================
+   1. DESIGN TOKENS
+========================================= */
+
+:root {
+    --navy: #142D43;
+    --navy-light: #25445C;
+    --teal: #16A6A6;
+
+    --background: #F8FAFB;
+    --surface: #FFFFFF;
+    --text: #1B2D3D;
+    --muted: #71808D;
+    --border: #E6EBEF;
+
+    --layer-1: #E96F70;
+    --layer-2: #E9A332;
+    --layer-3: #398B61;
+    --layer-4: #397FBE;
+    --layer-5: #8261B2;
+
+    --shadow: 0 18px 45px rgba(20, 45, 67, 0.09);
+    --radius: 16px;
+}
+
+
+/* =========================================
+   2. GLOBAL RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 42px 4%;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+button {
+    font: inherit;
+}
+
+
+/* =========================================
+   3. MAIN PAGE LAYOUT
+========================================= */
+
+.page-layout {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(320px, 0.85fr);
+    gap: 48px;
+
+    align-items: start;
+}
+
+.timeline-column {
+    min-width: 0;
+}
+
+.guide-column {
+    min-width: 0;
+}
+
+
+/* =========================================
+   4. PAGE TITLE
+========================================= */
+
+.page-title {
+    margin-bottom: 42px;
+}
+
+.page-title h1 {
+    color: var(--navy);
+    font-size: clamp(2rem, 3vw, 3.2rem);
+    font-weight: 750;
+    letter-spacing: -2px;
+    line-height: 1.15;
+}
+
+.page-title h1 span {
+    color: var(--teal);
+}
+
+
+/* =========================================
+   5. PYRAMID CONTAINER
+========================================= */
+
+.pyramid {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+}
+
+
+/* =========================================
+   6. PYRAMID LAYERS
+========================================= */
+
+.pyramid-layer {
+    position: relative;
+
+    width: 100%;
+    min-height: 112px;
+
+    display: grid;
+    grid-template-columns: 30% minmax(0, 1fr);
+    align-items: stretch;
+
+    overflow: hidden;
+
+    border-radius: 4px;
+    border-bottom: 5px solid var(--teal);
+
+    padding: 13px 15px 12px;
+    gap: 12px;
+}
+
+
+/* Layer widths create the stepped pyramid shape. */
+
+.pyramid-layer[data-layer="5"] {
+    width: 44%;
+}
+
+.pyramid-layer[data-layer="4"] {
+    width: 60%;
+}
+
+.pyramid-layer[data-layer="3"] {
+    width: 77%;
+}
+
+.pyramid-layer[data-layer="2"] {
+    width: 90%;
+}
+
+.pyramid-layer[data-layer="1"] {
+    width: 100%;
+}
+
+
+/* Individual layer colours. */
+
+.pyramid-layer[data-layer="1"] {
+    background: var(--layer-1);
+}
+
+.pyramid-layer[data-layer="2"] {
+    background: var(--layer-2);
+}
+
+.pyramid-layer[data-layer="3"] {
+    background: var(--layer-3);
+}
+
+.pyramid-layer[data-layer="4"] {
+    background: var(--layer-4);
+}
+
+.pyramid-layer[data-layer="5"] {
+    background: var(--layer-5);
+}
+
+
+/* =========================================
+   7. LAYER LABELS
+========================================= */
+
+.layer-label {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 5px 8px;
+    color: #FFFFFF;
+}
+
+.layer-number {
+    display: block;
+    margin-bottom: 4px;
+
+    font-size: 1.6rem;
+    font-weight: 800;
+    opacity: 0.75;
+}
+
+.layer-heading {
+    margin-bottom: 5px;
+
+    font-size: clamp(0.72rem, 0.9vw, 1rem);
+    font-weight: 750;
+    line-height: 1.25;
+}
+
+.layer-description {
+    font-size: clamp(0.58rem, 0.65vw, 0.72rem);
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   8. MILESTONE CARD GRID
+========================================= */
+
+.milestone-list {
+    min-width: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+
+    align-content: center;
+}
+
+/* Layer 1: Four foundation milestones in one row */
+.pyramid-layer[data-layer="1"] .milestone-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Layer 2: Three early AI systems in one row */
+.pyramid-layer[data-layer="2"] .milestone-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Layer 3: Eight machine learning milestones in two rows */
+.pyramid-layer[data-layer="3"] .milestone-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Layer 4: Four generative AI milestones in a 2 × 2 grid */
+.pyramid-layer[data-layer="4"] .milestone-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Layer 5: One future milestone */
+.pyramid-layer[data-layer="5"] .milestone-list {
+    grid-template-columns: 1fr;
+}
+
+
+/* =========================================
+   9. MILESTONE CARDS
+========================================= */
+
+.milestone-card {
+    position: relative;
+    min-width: 0;
+    min-height: 36px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 7px 7px 7px 11px;
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 4px;
+
+    background: rgba(17, 39, 55, 0.76);
+    color: #FFFFFF;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* The small vertical accent stripe. */
+
+.milestone-card::before {
+    content: "";
+
+    position: absolute;
+    top: 7px;
+    bottom: 7px;
+    left: 4px;
+
+    width: 2px;
+    border-radius: 4px;
+    background: var(--teal);
+}
+
+.milestone-card:hover,
+.milestone-card.active {
+    background: rgba(17, 39, 55, 0.95);
+    transform: translateY(-2px);
+}
+
+.milestone-card:focus-visible,
+.transition-marker:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 2px;
+}
+
+.milestone-year {
+    margin-bottom: 2px;
+
+    color: #A8E7E5;
+    font-size: 0.57rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.milestone-title {
+    font-size: clamp(0.58rem, 0.65vw, 0.72rem);
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   10. AI WINTER TRANSITION
+========================================= */
+
+.transition-marker {
+    width: 84%;
+    min-height: 48px;
+
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 16px;
+
+    border: 0;
+    border-radius: 4px;
+
+    background: #E6E9EC;
+    color: var(--navy);
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.transition-marker:hover {
+    background: #D8E0E5;
+}
+
+.transition-marker.active {
+    background: var(--navy);
+    color: #FFFFFF;
+    box-shadow: 0 0 0 2px var(--teal);
+}
+
+.transition-marker.active .transition-action {
+    color: #A8E7E5;
+}
+
+.transition-year {
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.transition-title {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.transition-action {
+    color: var(--teal);
+    font-size: 0.65rem;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   11. GUIDE INTRODUCTION
+========================================= */
+
+.guide-introduction {
+    max-width: 490px;
+    margin: 0 0 27px;
+
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   12. JOURNEY GUIDE PANEL
+========================================= */
+
+.journey-guide {
+    min-height: 530px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+
+/* Panel top bar. */
+
+.guide-header {
+    min-height: 58px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 24px;
+
+    border-bottom: 1px solid var(--border);
+
+    color: var(--navy);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.guide-header span:last-child {
+    color: var(--teal);
+}
+
+
+/* =========================================
+   13. GUIDE CONTENT AND EMPTY STATE
+========================================= */
+
+.guide-content {
+    flex: 1;
+    padding: 30px 32px;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* Decorative orbital graphic. */
+
+.guide-decoration {
+    position: relative;
+
+    width: 76px;
+    height: 76px;
+
+    margin-bottom: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #DDE9EF;
+    border-radius: 50%;
+}
+
+.guide-decoration::before,
+.guide-decoration::after {
+    content: "";
+
+    position: absolute;
+    width: 100%;
+    height: 35px;
+
+    border: 1px solid #DDE9EF;
+    border-radius: 50%;
+}
+
+.guide-decoration::after {
+    transform: rotate(60deg);
+}
+
+.guide-decoration span {
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 6px rgba(22, 166, 166, 0.12);
+}
+
+.guide-eyebrow {
+    margin-bottom: 13px;
+
+    color: var(--teal);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.empty-state h2 {
+    max-width: 340px;
+    margin-bottom: 15px;
+
+    color: var(--navy);
+    font-size: clamp(1.5rem, 2vw, 2.1rem);
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+}
+
+.guide-description {
+    max-width: 370px;
+
+    color: var(--muted);
+    font-size: 0.87rem;
+    line-height: 1.8;
+}
+
+
+/* Years of research statistic. */
+
+.guide-stat {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 28px;
+}
+
+.guide-stat strong {
+    color: #DCE5EB;
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.guide-stat span {
+    margin-top: 7px;
+
+    color: var(--muted);
+    font-size: 0.58rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   14. MILESTONE DETAILS
+========================================= */
+
+.detail-year {
+    margin-bottom: 8px;
+
+    color: var(--teal);
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.detail-title {
+    margin-bottom: 13px;
+
+    color: var(--navy);
+    font-size: 1.65rem;
+    line-height: 1.25;
+}
+
+.subfield-tag {
+    display: inline-block;
+
+    margin-bottom: 22px;
+    padding: 6px 10px;
+
+    border-radius: 30px;
+    background: #E8F5F5;
+    color: #167E7E;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.detail-section {
+    margin-bottom: 17px;
+}
+
+.detail-section h4 {
+    margin-bottom: 5px;
+
+    color: var(--navy);
+    font-size: 0.79rem;
+    font-weight: 800;
+}
+
+.detail-section p {
+    color: var(--muted);
+    font-size: 0.79rem;
+    line-height: 1.7;
+}
+
+.historical-note {
+    padding: 12px;
+
+    border-left: 3px solid var(--teal);
+    background: #F0F8F8;
+}
+
+
+/* =========================================
+   15. NAVIGATION CONTROLS
+========================================= */
+
+.navigation-controls {
+    min-height: 67px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 24px;
+
+    border-top: 1px solid var(--border);
+}
+
+.navigation-controls button {
+    padding: 8px 11px;
+
+    border: 0;
+    border-radius: 6px;
+
+    background: transparent;
+    color: var(--navy);
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.navigation-controls button:not(:disabled):hover {
+    background: #EAF4F4;
+    color: var(--teal);
+}
+
+.navigation-controls button:disabled {
+    color: #BCC5CB;
+    cursor: not-allowed;
+}
+
+#reset-btn {
+    color: var(--teal);
+}
+
+
+/* =========================================
+   16. ACCESSIBILITY
+========================================= */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* =========================================
+   17. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .page-layout {
+        grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.9fr);
+        gap: 28px;
+    }
+
+    .pyramid-layer {
+        grid-template-columns: 28% minmax(0, 1fr);
+        padding: 10px;
+    }
+
+    .milestone-list {
+        gap: 5px;
+    }
+
+    .milestone-card {
+        padding: 6px 5px 6px 9px;
+    }
+}
+
+
+@media (max-width: 1000px) {
+
+    body {
+        padding: 32px 4%;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .guide-column {
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .timeline-column {
+        width: 100%;
+    }
+
+    .page-title {
+        margin-bottom: 30px;
+    }
+
+    .pyramid-layer[data-layer="5"] {
+        width: 55%;
+    }
+
+    .pyramid-layer[data-layer="4"] {
+        width: 68%;
+    }
+
+    .pyramid-layer[data-layer="3"] {
+        width: 82%;
+    }
+
+    .pyramid-layer[data-layer="2"] {
+        width: 92%;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 24px 14px;
+    }
+
+    .page-title h1 {
+        font-size: 2rem;
+        letter-spacing: -1px;
+    }
+
+    .pyramid {
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .pyramid-layer,
+    .pyramid-layer[data-layer="1"],
+    .pyramid-layer[data-layer="2"],
+    .pyramid-layer[data-layer="3"],
+    .pyramid-layer[data-layer="4"],
+    .pyramid-layer[data-layer="5"] {
+        width: 100%;
+    }
+
+    .pyramid-layer {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .layer-label {
+        padding: 0 3px;
+    }
+
+    .layer-number {
+        font-size: 1.25rem;
+    }
+
+    .layer-heading {
+        font-size: 0.95rem;
+    }
+
+    .layer-description {
+        font-size: 0.72rem;
+    }
+
+    .milestone-list,
+    .pyramid-layer[data-layer="1"] .milestone-list,
+    .pyramid-layer[data-layer="2"] .milestone-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .milestone-card {
+        min-height: 52px;
+    }
+
+    .milestone-title {
+        font-size: 0.68rem;
+    }
+
+    .transition-marker {
+        width: 100%;
+        grid-template-columns: 1fr auto;
+    }
+
+    .transition-title {
+        grid-column: 1;
+    }
+
+    .transition-action {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+
+    .guide-introduction {
+        font-size: 0.85rem;
+    }
+
+    .journey-guide {
+        min-height: 500px;
+    }
+
+    .guide-content {
+        padding: 25px 22px;
+    }
+
+    .guide-header {
+        padding: 0 17px;
+        font-size: 0.58rem;
+    }
+
+    .navigation-controls {
+        padding: 10px 14px;
+    }
+}
+
