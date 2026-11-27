@@ -474,53 +474,58 @@ resetButton.addEventListener("click", resetTimeline);
 // 8. HIGHLIGHT THE ACTIVE MILESTONE
 // ==========================================
 
-function updateActiveCard() {
-
-    const cards = document.querySelectorAll(
-        ".milestone-card, .transition-marker"
-    );
-
-    cards.forEach(card => {
-
-        const isActive =
-            card.dataset.id === String(milestones[selectedIndex]?.id);
-
-        card.classList.toggle("active", isActive);
-    });
-}
-
-// ==========================================
-// 9. BUILD THE LAYER LEGEND
-// ==========================================
-
 function renderLegend() {
 
     legend.innerHTML = "";
 
-    const layerColours = {
-        1: "#F08080",
-        2: "#F4B942",
-        3: "#65A878",
-        4: "#5796D2",
-        5: "#9875C9"
+    const layerDetails = {
+        1: {
+            colour: "#E96F70",
+            subfields: "Philosophy, Computing and AI Foundations"
+        },
+        2: {
+            colour: "#E9A332",
+            subfields: "Symbolic AI, Expert Systems and NLP"
+        },
+        3: {
+            colour: "#398B61",
+            subfields: "Machine Learning, Neural Networks, Deep Learning and Robotics"
+        },
+        4: {
+            colour: "#397FBE",
+            subfields: "Generative AI, Transformers and Large Language Models"
+        },
+        5: {
+            colour: "#8261B2",
+            subfields: "Artificial General Intelligence and Future AI"
+        }
     };
 
-    // Display the legend from Layer 1 to Layer 5.
     layers.forEach(layer => {
+
+        const details = layerDetails[layer.id];
 
         const item = document.createElement("div");
         item.className = "legend-item";
 
         const swatch = document.createElement("span");
         swatch.className = "legend-swatch";
+        swatch.style.backgroundColor = details.colour;
 
-        swatch.style.backgroundColor = layerColours[layer.id];
+        const content = document.createElement("div");
+        content.className = "legend-content";
 
-        const label = document.createElement("span");
-        label.textContent = `Layer ${layer.id}: ${layer.title}`;
+        const title = document.createElement("strong");
+        title.textContent = `Layer ${layer.id}: ${layer.title}`;
+
+        const description = document.createElement("span");
+        description.textContent = details.subfields;
+
+        content.appendChild(title);
+        content.appendChild(description);
 
         item.appendChild(swatch);
-        item.appendChild(label);
+        item.appendChild(content);
 
         legend.appendChild(item);
     });
