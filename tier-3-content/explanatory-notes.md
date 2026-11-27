@@ -1,297 +1,419 @@
-# Tier 3 — Explanatory Notes
+# Tier 3 — AI Timeline Explanatory Notes
 
-The following notes connect each milestone with its significance, AI subfield, and influence on industry and everyday life.
+## Overview
 
-## 1. Before 1950 — Imagining artificial beings
+This stage develops the historical research from Tier 1 into explanatory content for the AI Timeline Pyramid.
 
-**What happened:** Long before computers, people imagined artificial beings such as Talos, the bronze guardian in Greek mythology. Mechanical automata later showed how mechanisms could imitate movement. These ideas form part of AI’s cultural background.
+The notes explain 20 historical milestones and one future-facing entry on Artificial General Intelligence (AGI). Each entry describes what happened, why it matters, its AI subfield and its relevance to industries or everyday life.
 
-**Why it matters:** They show that the ambition to build artificial life is much older than the technology needed to attempt it.
+The content follows the five thematic sections established during the research and design stages.
 
-**Subfield:** Foundations / cultural history.
+---
 
-**Impact on industry:** Automata contributed to mechanical engineering and entertainment. Their connection to modern AI is historical and cultural.
+# A. Foundations of Artificial Intelligence
 
-**Impact on everyday life:** Stories about artificial beings continue to influence how people imagine robots and intelligent machines.
+*These milestones explain the ideas and discoveries that made AI possible.*
 
-**Sources:** [Stanford: Adrienne Mayor's research on ancient artificial life](https://news.stanford.edu/stories/2019/02/ancient-myths-reveal-early-fantasies-artificial-life)
+## 1. Artificial Being and Machine Intelligence (Before 1950)
 
-## 2. 1943 — McCulloch and Pitts model artificial neurons
+**What happened?**
 
-**What happened:** Warren McCulloch and Walter Pitts published a mathematical treatment of simplified, all-or-none neurons and the logical operations their networks could perform.
+Long before computers existed, human beings imagined artificial entities capable of movement, action and human-like behaviour. Ancient myths, such as the Greek story of Talos, and early mechanical inventions reflected the desire to create artificial beings that could perform tasks independently.
 
-**Why it matters:** Their work connected simplified models of neurons with logic and computation, providing a foundation for later neural-network research.
+**Why does it matter?**
 
-**Subfield:** Neural networks / mathematical foundations.
+These ideas represent some of the earliest cultural and philosophical expressions of humanity's interest in artificial life and mechanical intelligence. They helped establish questions about whether human-like abilities could be reproduced through artificial creations.
 
-**Impact on industry:** This early theoretical work helped establish the research tradition behind learning-based pattern recognition.
+**AI subfield:** Foundations of Artificial Intelligence; philosophical foundations of machine intelligence.
 
-**Impact on everyday life:** Its influence is indirect, reaching image and speech recognition through decades of later developments.
+**Real-world impact:**
 
-**Sources:** [McCulloch & Pitts (1943), original paper](https://doi.org/10.1007/BF02478259)
+Although these early ideas were not technological AI systems, they influenced how people imagined automation, robotics and intelligent machines. They provide historical context for the later scientific pursuit of artificial intelligence.
 
-## 3. 1950 — Turing proposes the imitation game
+**Historical clarification:** The myth of Talos is a cultural precursor, not an actual AI breakthrough.
 
-**What happened:** Alan Turing published Computing Machinery and Intelligence, using the imitation game to examine machine intelligence through a conversational test.
+## 2. McCulloch and Pitts' Artificial Neuron Model (1943)
 
-**Why it matters:** The imitation game gave researchers a practical way to discuss machine intelligence by considering behaviour that could be observed.
+**What happened?**
 
-**Subfield:** Foundations / evaluation.
+Warren McCulloch and Walter Pitts published a mathematical model describing how simplified artificial neurons could process information. Their model represented neurons as logical units that received inputs and produced outputs according to specific rules.
 
-**Impact on industry:** It influenced how researchers and developers think about evaluating conversational systems.
+**Why does it matter?**
 
-**Impact on everyday life:** It remains a useful starting point for asking what a chatbot’s fluent conversation actually demonstrates.
+Their work demonstrated that aspects of neural activity could be represented mathematically. It laid important theoretical groundwork for artificial neural networks and later research into machine learning.
 
-**Sources:** [Turing (1950), Computing Machinery and Intelligence](https://academic.oup.com/mind/article/LIX/236/433/986238)
+**AI subfield:** Artificial Neural Networks; Computational Neuroscience.
 
-## 4. 1955–1956 — The Dartmouth proposal and summer project
+**Real-world impact:**
 
-**What happened:** The 1955 proposal by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon used the term artificial intelligence for a summer research project held at Dartmouth in 1956.
+The ideas contributed to the development of neural-network research, which later became important in applications such as image recognition, speech processing, pattern detection and generative AI.
 
-**Why it matters:** The project helped give AI a name and a shared research agenda. The name appeared in the 1955 proposal, while the summer project took place in 1956.
+## 3. Alan Turing and Computing Machinery and Intelligence (1950)
 
-**Subfield:** Foundations / research organisation.
+**What happened?**
 
-**Impact on industry:** A common research agenda helped shape the academic and industrial laboratories that developed later AI applications.
+Alan Turing published *Computing Machinery and Intelligence* in 1950. He introduced the imitation game, now commonly associated with the Turing Test, as a way to examine whether a machine could produce conversational responses that were indistinguishable from those of a human.
 
-**Impact on everyday life:** It explains the origin of the broad term AI, which now covers many technologies used in everyday products.
+**Why does it matter?**
 
-**Sources:** [McCarthy et al. (1955), original Dartmouth proposal](https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html)
+Turing shifted an abstract question about whether machines can think towards a more practical discussion about observable intelligent behaviour. His work influenced philosophical and scientific discussions about machine intelligence and its evaluation.
 
-## 5. 1956 — Logic Theorist demonstrates automated reasoning
+**AI subfield:** Foundations of Artificial Intelligence; Machine Intelligence.
 
-**What happened:** Allen Newell, Herbert Simon, and Cliff Shaw developed Logic Theorist, an early AI program that searched for proofs of mathematical theorems.
+**Real-world impact:**
 
-**Why it matters:** It showed that computers could manipulate symbols and search for solutions to problems involving logical reasoning.
+The imitation game influenced later discussions about conversational systems and the evaluation of machine-generated responses. Modern chatbots and conversational AI raise related questions about how convincingly machines can communicate with people.
 
-**Subfield:** Symbolic AI / search / theorem proving.
+**Historical clarification:** Turing did not invent Artificial Intelligence in 1950. His contribution helped establish an important framework for thinking about machine intelligence.
 
-**Impact on industry:** Automated reasoning later became important in formal verification, where software and hardware are checked against specified requirements.
+## 4. Dartmouth Summer Research Project on Artificial Intelligence (1956)
 
-**Impact on everyday life:** Its effect is usually behind the scenes, through methods that improve the dependability of systems people use.
+**What happened?**
 
-**Sources:** [Newell, Shaw & Simon (1956), Logic Theory Machine report](https://iiif.library.cmu.edu/file/Newell_box00004_fld00294_doc0001/Newell_box00004_fld00294_doc0001.pdf)
+The Dartmouth Summer Research Project on Artificial Intelligence brought researchers together in 1956 to investigate whether aspects of learning and intelligence could be described precisely enough for machines to simulate them.
 
-## 6. 1958 — Rosenblatt publishes the perceptron
+The term Artificial Intelligence had already appeared in the 1955 project proposal associated with John McCarthy.
 
-**What happened:** Frank Rosenblatt described the perceptron, an early model that adjusts connection weights to learn to classify patterns.
+**Why does it matter?**
 
-**Why it matters:** It made learning from examples a practical research direction. A single-layer perceptron has limits, but the learning approach became an important foundation for later models.
+The workshop helped establish Artificial Intelligence as a recognised field of research. It encouraged researchers to investigate problems involving reasoning, learning, language and problem-solving under a shared research identity.
 
-**Subfield:** Machine learning / neural networks.
+**AI subfield:** Artificial Intelligence Foundations; AI Research.
 
-**Impact on industry:** Trainable classifiers helped establish the research direction behind document recognition and automated inspection.
+**Real-world impact:**
 
-**Impact on everyday life:** Later learning systems recognise handwriting and classify messages, extending the broader idea of learning decisions from examples.
+The establishment of AI as a research field helped create the academic and scientific foundation for later developments in intelligent software, robotics, machine learning and natural language processing.
 
-**Sources:** [Rosenblatt (1958), original perceptron paper](https://doi.org/10.1037/h0042519)
+## 5. The Logic Theorist (1956)
 
-## 7. 1966 — Weizenbaum publishes ELIZA
+**What happened?**
 
-**What happened:** Joseph Weizenbaum published ELIZA, a program that used pattern matching and transformation rules to generate responses. Its DOCTOR script imitated aspects of a therapist's conversation.
+The Logic Theorist was developed by Allen Newell, Herbert A. Simon and Cliff Shaw. It was an early AI program designed to prove mathematical theorems using symbolic logic and search techniques.
 
-**Why it matters:** ELIZA demonstrated the appeal of conversational interfaces and showed how easily people can read understanding into a program’s responses.
+**Why does it matter?**
 
-**Subfield:** Natural language processing / rule-based dialogue.
+It demonstrated that computers could perform tasks involving logical reasoning rather than simply following instructions for numerical calculations. Its ability to find proofs showed the potential of symbolic approaches to artificial intelligence.
 
-**Impact on industry:** It became a reference point for conversational interfaces and scripted customer-service systems.
+**AI subfield:** Symbolic AI; Automated Reasoning.
 
-**Impact on everyday life:** It helps explain why a chatbot can feel attentive even when its replies come from simple language rules.
+**Real-world impact:**
 
-**Sources:** [Weizenbaum (1966), original ELIZA paper](https://doi.org/10.1145/365153.365168)
+The ideas behind automated reasoning influenced later systems used in mathematical theorem proving, knowledge representation, rule-based decision-making and other applications requiring logical problem-solving.
 
-## 8. c. 1974–1980 — The first AI winter
+---
 
-**What happened:** During the 1970s, criticism of AI's limited progress and difficulties scaling methods contributed to reduced confidence and support in parts of the field. The Lighthill review is one important British example.
+# B. Early AI Systems and Neural-Network Learning
 
-**Why it matters:** The setbacks showed that promising demonstrations could struggle with larger, less controlled problems. The dates are approximate, and research continued through the downturn.
+*This period saw researchers move from theoretical ideas to working AI programs.*
 
-**Subfield:** Field history / funding and evaluation.
+## 6. The Perceptron (1958)
 
-**Impact on industry:** The period encouraged more cautious investment and greater attention to practical, measurable results.
+**What happened?**
 
-**Impact on everyday life:** It offers a useful lesson for judging AI products: performance in ordinary situations matters as much as an impressive demonstration.
+Frank Rosenblatt introduced the Perceptron, an early trainable neural-network model. It was designed to learn from examples by adjusting its internal connection weights to recognise patterns.
 
-**Sources:** [University of Edinburgh: institutional history of AI](https://www.aiai.ed.ac.uk/events/edcomphistory2007/AIhistory.htm); [Lighthill: original general survey](https://www.aiai.ed.ac.uk/events/lighthill1973/lighthill.pdf)
+**Why does it matter?**
 
-## 9. c. 1980–1981 — R1/XCON configures computer systems
+The Perceptron demonstrated that a machine could learn to distinguish patterns from data instead of depending entirely on manually programmed rules. It became an important early development in neural-network learning.
 
-**What happened:** John McDermott's R1, later called XCON, entered operational use at Digital Equipment Corporation around 1980, helping configure computer orders with rules about components and constraints.
+**AI subfield:** Artificial Neural Networks; Machine Learning.
 
-**Why it matters:** R1 showed that specialist knowledge could be captured as rules and used to solve a valuable business problem. Keeping those rules up to date was a continuing challenge.
+**Real-world impact:**
 
-**Subfield:** Expert systems / knowledge representation.
+The Perceptron contributed to the development of machine-learning research and later neural-network systems used in classification, image recognition and pattern detection.
 
-**Impact on industry:** Computer configuration became a practical example of expert-system automation for a complex business process.
+**Technical clarification:** The original single-layer Perceptron could not solve every type of classification problem. Its limitations became an important part of early neural-network research.
 
-**Impact on everyday life:** Configuration systems help suppliers put together compatible products and reduce ordering mistakes.
+## 7. ELIZA (1966)
 
-**Sources:** [McDermott (1982), R1: A Rule-Based Configurer of Computer Systems](https://www.sciencedirect.com/science/article/pii/0004370282900212)
+**What happened?**
 
-## 10. 1986 — Backpropagation gains renewed influence
+Joseph Weizenbaum developed ELIZA, a computer program that simulated human conversation through keyword recognition and predefined response patterns. One of its well-known scripts imitated a Rogerian psychotherapist.
 
-**What happened:** David Rumelhart, Geoffrey Hinton, and Ronald Williams published influential work demonstrating learning in multilayer neural networks through backpropagation of errors.
+**Why does it matter?**
 
-**Why it matters:** The paper helped popularise the training of useful internal representations in multilayer networks. It built on earlier work on neural networks and error-based learning.
+ELIZA demonstrated that computers could create the impression of conversation without necessarily understanding the meaning of what users said. It became an important early example of natural language interaction between humans and computers.
 
-**Subfield:** Neural networks / deep learning.
+**AI subfield:** Natural Language Processing; Conversational Systems.
 
-**Impact on industry:** Gradient-based training became central to many systems for image recognition, speech processing, and language modelling.
+**Real-world impact:**
 
-**Impact on everyday life:** Its later influence reaches speech recognition and photo organisation, alongside improvements in data and computing power.
+ELIZA influenced later research into chatbots and conversational interfaces. It also raised questions about how people interpret computer-generated responses and whether conversational behaviour should be confused with genuine understanding.
 
-**Sources:** [Rumelhart, Hinton & Williams (1986), original Nature paper](https://www.nature.com/articles/323533a0)
+## 8. The First AI Winter (1974–1980)
 
-## 11. 1997 — Deep Blue defeats Garry Kasparov
+**What happened?**
 
-**What happened:** IBM's Deep Blue won its six-game rematch against reigning world chess champion Garry Kasparov in May 1997.
+The First AI Winter was a period characterised by reduced funding, declining confidence and criticism of artificial intelligence research. Early AI systems had failed to meet some of the ambitious expectations surrounding their capabilities.
 
-**Why it matters:** Deep Blue combined specialised hardware, large-scale search, and chess evaluation to excel at a clearly defined task.
+**Why does it matter?**
 
-**Subfield:** Game AI / search / evaluation.
+The period exposed limitations in early AI techniques, including their difficulty handling complex real-world problems. It demonstrated that progress in artificial intelligence could be affected by unrealistic expectations, technical limitations and funding decisions.
 
-**Impact on industry:** The match highlighted the potential of specialised AI and high-performance computing for demanding search problems.
+**AI subfield:** AI History; Research and Development.
 
-**Impact on everyday life:** It changed expectations about computer chess and gave the public a memorable example of a machine outperforming a world expert.
+**Real-world impact:**
 
-**Sources:** [IBM: Deep Blue history](https://www.ibm.com/history/deep-blue)
+The AI Winter influenced how researchers, institutions and investors approached AI development. It highlighted the importance of realistic goals, sustainable research funding and careful evaluation of technological capabilities.
 
-## 12. 2004–2007 — DARPA's autonomous vehicle challenges
+**Historical clarification:** The AI Winter was a period of reduced confidence and investment, not a separate AI technology or algorithm.
 
-**What happened:** No vehicle finished DARPA's 2004 Grand Challenge. Five finished in 2005, led by Stanford's Stanley. The 2007 Urban Challenge added driving tasks in a simulated urban environment.
+## 9. R1/XCON Expert System (1980–1981)
 
-**Why it matters:** The competitions brought perception, planning, and control together in demanding driving environments. They also exposed the challenges of moving beyond a controlled test course.
+**What happened?**
 
-**Subfield:** Robotics / autonomous systems / perception.
+R1, later known as XCON, was developed in the late 1970s and became operational at Digital Equipment Corporation around 1980. It used a collection of expert-defined rules to help configure computer systems according to customer requirements.
 
-**Impact on industry:** They helped develop a research community and technologies relevant to autonomous transport and mobile robotics.
+**Why does it matter?**
 
-**Impact on everyday life:** Their legacy informs autonomous-vehicle and delivery-robot research, where handling varied real-world conditions remains essential.
+R1 demonstrated that specialised knowledge and rule-based reasoning could be applied to practical industrial problems. It showed how expert systems could support complex decision-making within a specific domain.
 
-**Sources:** [DARPA: Grand Challenge history](https://www.darpa.mil/about/innovation-timeline/grand-challenge); [DARPA: ten-year retrospective, including Urban Challenge](https://www.darpa.mil/news/2014/grand-challenge-ten-years-later)
+**AI subfield:** Expert Systems; Knowledge-Based Systems.
 
-## 13. 2006–2009 — The Netflix Prize advances recommendation research
+**Real-world impact:**
 
-**What happened:** Netflix launched a competition in 2006 to improve movie-rating prediction accuracy by 10 percent over its existing benchmark. The prize was awarded in 2009.
+The system helped automate computer configuration at DEC, reducing the need for manual configuration work and demonstrating the commercial value of specialised AI systems.
 
-**Why it matters:** The contest accelerated collaborative filtering, matrix factorisation, and ensemble methods. It also showed how a measurable prediction task can drive progress on a wider problem.
+## 10. Backpropagation (1986)
 
-**Subfield:** Machine learning / recommender systems.
+**What happened?**
 
-**Impact on industry:** Netflix used lessons from the competition while balancing prediction accuracy, engineering cost, and changes in its service.
+David Rumelhart, Geoffrey Hinton and Ronald Williams published influential work on backpropagation in 1986. The method enabled errors produced by a neural network to be propagated backwards through its layers so that internal connection weights could be adjusted during training.
 
-**Impact on everyday life:** Recommendation systems help people discover films, music, and other content that matches their interests.
+**Why does it matter?**
 
-**Sources:** [Netflix engineers: Recommendations, Beyond the 5 Stars, Part 1](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429)
+Backpropagation helped make the training of multilayer neural networks more practical. It became a central technique in the development of modern deep learning.
 
-## 14. 2009 — ImageNet introduces a large labelled image database
+**AI subfield:** Artificial Neural Networks; Deep Learning.
 
-**What happened:** Jia Deng and colleagues presented ImageNet, a large image database organised using the WordNet hierarchy. Its major recognition challenge, ILSVRC, began in 2010.
+**Real-world impact:**
 
-**Why it matters:** Large training datasets and shared evaluation gave computer-vision researchers a stronger basis for developing and comparing methods. ImageNet appeared in 2009; its major recognition challenge began in 2010.
+Backpropagation underpins the training of many modern neural-network systems, including models used for image recognition, speech processing, language understanding and generative AI.
 
-**Subfield:** Computer vision / datasets and benchmarks.
+**Historical clarification:** The 1986 publication popularised an influential approach to training multilayer networks; it did not invent every aspect of backpropagation.
 
-**Impact on industry:** ImageNet became a resource for training and evaluating visual-recognition models, helping research on inspection, image search, and visual categorisation.
+---
 
-**Impact on everyday life:** Later developments support photo organisation and visual search. The dataset also raises important questions about how labels and image selection affect model behaviour.
+# C. The Machine Learning and Deep Learning Revolution
 
-**Sources:** [Deng et al. (2009), ImageNet original paper](https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf)
+*This period saw AI become increasingly capable of learning from data rather than depending entirely on manually written rules.*
 
-## 15. 2012 — AlexNet demonstrates deep learning's visual-recognition strength
+## 11. Deep Blue Defeats Garry Kasparov (1997)
 
-**What happened:** Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton's deep convolutional network achieved a decisive result in the 2012 ImageNet recognition competition.
+**What happened?**
 
-**Why it matters:** AlexNet brought together deep convolutional networks, a large dataset, and effective GPU training, helping make deep learning a leading approach to visual recognition.
+IBM's Deep Blue defeated world chess champion Garry Kasparov in a six-game match in 1997. The computer used specialised hardware and powerful search techniques to examine possible chess moves and select its actions.
 
-**Subfield:** Deep learning / computer vision.
+**Why does it matter?**
 
-**Impact on industry:** Its success encouraged adoption of learned visual features for image classification and other computer-vision tasks.
+The victory demonstrated that a specialised computer system could outperform a world champion in a highly complex intellectual game. It became a major milestone in the history of computer intelligence.
 
-**Impact on everyday life:** Later systems built on this research direction support visual search and photo categorisation.
+**AI subfield:** Game AI; Search and Planning.
 
-**Sources:** [Krizhevsky, Sutskever & Hinton (2012), original paper](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks)
+**Real-world impact:**
 
-## 16. 2014 — Generative adversarial networks are introduced
+Deep Blue attracted worldwide attention to the capabilities of specialised computing and AI. Its techniques also illustrated how search and optimisation could be applied to complex decision-making problems.
 
-**What happened:** Ian Goodfellow and colleagues introduced GANs: a generator produces samples while a discriminator learns to distinguish generated samples from training examples.
+**Technical clarification:** Deep Blue relied heavily on specialised chess search and evaluation techniques. It was not a deep-learning system.
 
-**Why it matters:** The competition between the two networks provided a powerful new way to learn to generate samples that resemble training data.
+## 12. DARPA Grand and Urban Challenges (2004–2007)
 
-**Subfield:** Generative AI / deep learning.
+**What happened?**
 
-**Impact on industry:** Later applications include synthetic images and image transformation for design and media production.
+The Defense Advanced Research Projects Agency (DARPA) organised autonomous vehicle competitions to encourage progress in self-driving technology.
 
-**Impact on everyday life:** Image synthesis supports creative editing while also making it easier to produce misleading visual content.
+The 2004 Grand Challenge ended without any vehicle completing the course. In 2005, five vehicles successfully completed it, with Stanford University's Stanley taking first place. The 2007 Urban Challenge introduced a more complex simulated urban environment involving traffic rules and other vehicles.
 
-**Sources:** [Goodfellow et al. (2014), original GAN paper](https://arxiv.org/abs/1406.2661)
+**Why does it matter?**
 
-## 17. 2016 — AlphaGo defeats Lee Sedol
+The competitions demonstrated measurable progress in autonomous navigation, vehicle perception, planning and decision-making. They encouraged researchers and engineers to develop systems capable of operating in challenging environments.
 
-**What happened:** DeepMind's AlphaGo defeated Lee Sedol by four games to one in March 2016, combining deep neural networks, search, and reinforcement learning.
+**AI subfield:** Robotics; Autonomous Systems; Computer Vision.
 
-**Why it matters:** It showed how learned policies and value estimates could guide search through a huge space of possible moves.
+**Real-world impact:**
 
-**Subfield:** Reinforcement learning / deep learning / search.
+The challenges contributed to research and development in autonomous vehicles and related technologies. Their influence can be seen in later work on self-driving cars, robotic navigation and intelligent transportation systems.
 
-**Impact on industry:** The result increased interest in learning-based planning and optimisation, with later research exploring applications beyond games.
+## 13. Netflix Prize Competition (2006–2009)
 
-**Impact on everyday life:** Go players gained new strategies to study, while the wider influence reached later research on learning and planning.
+**What happened?**
 
-**Sources:** [Google DeepMind: AlphaGo methods and matches](https://deepmind.google/research/alphago/)
+Netflix launched the Netflix Prize competition to encourage researchers to improve its movie recommendation system. Participants developed algorithms that predicted how users would rate films based on available rating data.
 
-## 18. 2017 — The Transformer architecture is published
+**Why does it matter?**
 
-**What happened:** Ashish Vaswani and colleagues published Attention Is All You Need, introducing the Transformer architecture and demonstrating strong machine-translation results.
+The competition demonstrated the value of machine learning for analysing user preferences and producing personalised recommendations. It also encouraged collaboration and experimentation within the research community.
 
-**Why it matters:** The Transformer made sequence modelling more parallelisable by building its architecture around attention. It developed earlier attention ideas into a design that became central to many language models.
+**AI subfield:** Machine Learning; Recommendation Systems.
 
-**Subfield:** Deep learning / NLP / language models.
+**Real-world impact:**
 
-**Impact on industry:** Transformers became a foundation for many language and other AI systems, supporting translation, document tools, and code assistance.
+Recommendation systems became increasingly important in digital services. Similar approaches are used to suggest films, music, products, videos and other content based on user behaviour and preferences.
 
-**Impact on everyday life:** Later Transformer-based systems help translate messages, summarise documents, and draft text, with users still needing to check important outputs.
+## 14. ImageNet Is Introduced (2009)
 
-**Sources:** [Vaswani et al. (2017), Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+**What happened?**
 
-## 19. 2020 — GPT-3 demonstrates large-scale few-shot language learning
+ImageNet was introduced by researchers as a large-scale image database organised according to the WordNet hierarchy. It provided a substantial collection of labelled images for researchers working on computer vision.
 
-**What happened:** Tom Brown and colleagues introduced GPT-3, a 175-billion-parameter autoregressive language model, and evaluated tasks with instructions and examples supplied in text prompts.
+**Why does it matter?**
 
-**Why it matters:** GPT-3 showed that examples in a prompt could guide a large pretrained model through many tasks without changing its weights for each one.
+ImageNet provided researchers with a large dataset for training and evaluating computer vision systems. It helped support standardised comparisons between different approaches to image recognition.
 
-**Subfield:** Generative AI / large language models.
+The ImageNet Large Scale Visual Recognition Challenge (ILSVRC), which became an influential benchmark for image classification, began in 2010.
 
-**Impact on industry:** It encouraged general-purpose text-generation interfaces for drafting, classification, summarisation, and related workflows.
+**AI subfield:** Computer Vision; Machine Learning; Data.
 
-**Impact on everyday life:** People could describe a task and provide examples in ordinary text rather than train a separate model, while still checking responses for mistakes.
+**Real-world impact:**
 
-**Sources:** [Brown et al. (2020), Language Models Are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
+Large labelled image datasets helped advance image-recognition technology. Related techniques are now used in applications such as image search, medical imaging, object detection and visual inspection.
 
-## 20. 2022 — ChatGPT opens conversational AI to a broad public
+**Technical clarification:** ImageNet is a dataset, not an AI algorithm. Its importance comes from the data and research opportunities it provided.
 
-**What happened:** OpenAI publicly introduced ChatGPT on 30 November 2022. The initial research preview used a GPT-3.5-series model adapted for conversation, including training with human feedback.
+## 15. AlexNet Wins the ImageNet Challenge (2012)
 
-**Why it matters:** The conversational interface made follow-up questions and instruction-based interaction accessible to a much wider audience.
+**What happened?**
 
-**Subfield:** Generative AI / LLMs / human–AI interaction.
+AlexNet, a deep convolutional neural network developed by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton, achieved a major breakthrough in the 2012 ImageNet Large Scale Visual Recognition Challenge.
 
-**Impact on industry:** Conversational systems made drafting, support, coding assistance, and knowledge-work experiments accessible through a familiar text interface.
+It demonstrated the effectiveness of deep neural networks trained using large datasets and GPU computing.
 
-**Impact on everyday life:** Users could ask for explanations, writing help, translations, and ideas. Its launch also brought attention to plausible-sounding answers that could be wrong.
+**Why does it matter?**
 
-**Sources:** [OpenAI (30 November 2022), Introducing ChatGPT](https://openai.com/index/chatgpt/)
+AlexNet showed that deep convolutional neural networks could achieve powerful results in large-scale image recognition. Its success helped renew interest in deep learning and encouraged wider adoption of neural-network approaches.
 
-## 21. Future / open question — AGI and the question of general intelligence
+**AI subfield:** Deep Learning; Computer Vision.
 
-**What happened:** Artificial general intelligence describes the goal of systems that can handle a broad range of intellectual tasks and adapt across domains. Researchers use different definitions and ways of measuring that breadth.
+**Real-world impact:**
 
-**Why it matters:** AGI brings together questions about capability, evaluation, autonomy, and safety. It is included here as an open research direction, with no guaranteed achievement date.
+The success of deep learning contributed to advances in image classification, facial recognition, object detection, medical image analysis and other computer-vision applications.
 
-**Subfield:** General intelligence / evaluation / AI safety.
+---
 
-**Impact on industry:** Possible effects include broader automation and faster scientific discovery, depending on reliability, cost, governance, and the capabilities achieved.
+# D. Generative AI and Large Language Models
 
-**Impact on everyday life:** The main questions include who benefits, how people keep meaningful control, and how a system’s limits are measured. Superintelligence is a separate, more speculative idea.
+*This is where AI development begins to look much more like the technology we interact with today.*
 
-**Sources:** [Morris et al., Levels of AGI (2023; revised 2025)](https://arxiv.org/abs/2311.02462)
+## 16. Generative Adversarial Networks (2014)
+
+**What happened?**
+
+Generative Adversarial Networks (GANs) were introduced by Ian Goodfellow and his collaborators in 2014. The framework involves two neural networks competing with each other: a generator that creates synthetic data and a discriminator that attempts to distinguish generated data from real examples.
+
+**Why does it matter?**
+
+GANs introduced an influential approach to generative modelling. Through their competition, the two networks can improve the quality of generated outputs, making it possible to create increasingly realistic synthetic data.
+
+**AI subfield:** Generative AI; Deep Learning.
+
+**Real-world impact:**
+
+GANs have been applied to image generation, image enhancement, image editing, synthetic data creation and other creative and research applications.
+
+## 17. AlphaGo Defeats Lee Sedol (2016)
+
+**What happened?**
+
+Google DeepMind's AlphaGo defeated professional Go player Lee Sedol in a five-game match in 2016. The system combined deep neural networks with search techniques and reinforcement learning to select moves in the complex board game.
+
+**Why does it matter?**
+
+The achievement demonstrated that AI systems could handle strategic environments with extremely large numbers of possible decisions. It highlighted the potential of combining neural networks, learning and search.
+
+**AI subfield:** Deep Learning; Reinforcement Learning; Game AI.
+
+**Real-world impact:**
+
+AlphaGo attracted worldwide attention to reinforcement learning and advanced AI research. Related learning and decision-making approaches have potential applications in robotics, optimisation and other complex decision-making tasks.
+
+## 18. Transformer Architecture (2017)
+
+**What happened?**
+
+Researchers introduced the Transformer architecture in the paper *Attention Is All You Need* in 2017. The architecture uses attention mechanisms to process relationships between elements in a sequence, rather than relying entirely on recurrent processing.
+
+**Why does it matter?**
+
+Transformers made it possible to process language sequences efficiently and capture relationships between words and other tokens. The architecture became a foundation for many modern large language models.
+
+**AI subfield:** Deep Learning; Natural Language Processing; Large Language Models.
+
+**Real-world impact:**
+
+Transformer-based systems power many modern language technologies, including machine translation, text generation, summarisation, conversational AI and other language-processing applications.
+
+## 19. GPT-3 Demonstrates Large-Scale Few-Shot Language Learning (2020)
+
+**What happened?**
+
+OpenAI introduced GPT-3, an autoregressive language model with 175 billion parameters. Trained on large amounts of text, it demonstrated the ability to perform a range of language tasks through prompts.
+
+It also demonstrated few-shot learning, in which examples provided within a prompt guide the model's responses without requiring additional task-specific training.
+
+**Why does it matter?**
+
+GPT-3 demonstrated how scaling language models could produce increasingly flexible language-generation and task-completion capabilities. It helped advance research into large language models and prompt-based interaction.
+
+**AI subfield:** Generative AI; Natural Language Processing; Large Language Models.
+
+**Real-world impact:**
+
+GPT-3 demonstrated potential applications in text generation, summarisation, question answering, coding assistance and content creation. It also influenced the development and adoption of later conversational AI systems.
+
+## 20. ChatGPT Is Publicly Introduced (2022)
+
+**What happened?**
+
+OpenAI publicly introduced ChatGPT on 30 November 2022. Based on models from the GPT-3.5 series, ChatGPT was designed to interact conversationally with users and respond to instructions and questions.
+
+**Why does it matter?**
+
+ChatGPT made conversational generative AI more accessible to the general public. It demonstrated how large language models could be presented through an interface that allowed people to interact with AI using everyday language.
+
+**AI subfield:** Generative AI; Natural Language Processing; Large Language Models.
+
+**Real-world impact:**
+
+ChatGPT popularised everyday interaction with generative AI. People began using conversational AI tools for learning, research assistance, writing, brainstorming, programming support and other knowledge-based tasks.
+
+---
+
+# E. The Future of Artificial Intelligence
+
+*This section explores the possible future direction of artificial intelligence, particularly the pursuit of systems capable of broad, adaptable and general-purpose intelligence.*
+
+## 21. Artificial General Intelligence (AGI) — Future Research Goal
+
+**What is it?**
+
+Artificial General Intelligence refers to a hypothetical form of AI capable of performing a broad range of intellectual tasks, adapting to unfamiliar situations and applying knowledge across different domains.
+
+Unlike specialised AI systems designed for particular tasks, AGI would be expected to demonstrate more general and flexible problem-solving abilities.
+
+**Why does it matter?**
+
+The pursuit of AGI raises important research questions about learning, reasoning, adaptability and the nature of intelligence. It represents an ambitious direction in artificial intelligence research.
+
+**AI subfield:** Artificial General Intelligence; General-Purpose AI Research.
+
+**Potential real-world impact:**
+
+If achieved, AGI could potentially transform scientific research, education, healthcare, engineering, industry and many other areas requiring complex intellectual work. However, its actual capabilities and implications remain uncertain.
+
+**Historical clarification:**
+
+AGI remains an open research goal. There is no universally agreed definition or established test confirming that AGI has been achieved. It is therefore presented as a future-facing entry rather than a completed historical breakthrough.
+
+---
+
+## Conclusion
+
+The milestones in this timeline demonstrate how Artificial Intelligence developed from early philosophical ideas and mathematical models into systems capable of learning from data, recognising patterns, processing language and generating content.
+
+The progression also shows that AI development has not been a straight path. Periods of limited progress, renewed research, technological breakthroughs and increasing computational power have all contributed to its evolution.
+
+From early artificial-neuron models to modern large language models, each milestone has contributed ideas, methods or infrastructure that influenced subsequent developments.
+
+The future-facing AGI entry highlights that the pursuit of more general and adaptable machine intelligence remains an ongoing research challenge.
+
+Together, these explanatory notes provide the educational content supporting the interactive AI Timeline Pyramid.
